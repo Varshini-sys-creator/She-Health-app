@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>She Health System</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-brand">🌸 She Health System</div>
+  <button class="nav-toggle" onclick="toggleNav()">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="showPage('home')">Home</a></li>
+    <li><a href="#" onclick="showPage('profile')">Profile</a></li>
+    <li><a href="#" onclick="showPage('period')">Period Tracker</a></li>
+    <li><a href="#" onclick="showPage('mood')">Mood & Wellness</a></li>
+    <li><a href="#" onclick="showPage('symptoms')">Symptoms</a></li>
+    <li><a href="#" onclick="showPage('diet')">Diet & Routine</a></li>
+    <li><a href="#" onclick="showPage('shop')">Shop</a></li>
+    <li><a href="#" onclick="showPage('childcare')">Child Care</a></li>
+  </ul>
+</nav>
+
+<!-- ===================== HOME PAGE ===================== -->
+<div id="page-home" class="page active">
+
+  <!-- HERO with real photo -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-badge">✨ Your Complete Women's Health Companion</div>
+      <h1 class="hero-title">She Health<br/><span>System</span></h1>
+      <p class="hero-tagline">Empowering every woman — body, mind, and soul. Track, heal, and thrive with tools built just for you.</p>
+      <div class="hero-stats">
+        <div class="hero-stat"><span class="num">8</span><span class="lbl">Modules</span></div>
+        <div class="hero-stat"><span class="num">100%</span><span class="lbl">Private</span></div>
+        <div class="hero-stat"><span class="num">Free</span><span class="lbl">Always</span></div>
+      </div>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="showPage('profile')">🚀 Get Started</button>
+        <button class="btn btn-outline" onclick="showPage('period')">📅 Track My Cycle</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+           alt="Woman doing yoga" loading="lazy"/>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS with real photos -->
+  <section class="features-section">
+    <h2 class="section-title">Everything You Need</h2>
+    <p class="section-sub">Seven powerful modules designed around a woman's life</p>
+    <div class="cards-grid">
+
+      <div class="card" onclick="showPage('profile')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&q=80" alt="Health Profile"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#8338ec,#3a86ff)">👤</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Health Profile</h3>
+          <p>Store your personal health data securely on your device.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('period')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80" alt="Period Tracker"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#ff006e,#8338ec)">📅</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Period Tracker</h3>
+          <p>Track your cycle, symptoms, and get timely reminders.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('mood')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=400&q=80" alt="Mood Wellness"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#fb5607,#ffbe0b)">😊</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Mood & Wellness</h3>
+          <p>Daily mood check-ins with personalized mental wellness tips.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('symptoms')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&q=80" alt="Symptoms Checker"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#ff4d6d,#ff006e)">🩺</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Symptoms Checker</h3>
+          <p>Understand your symptoms and get first-aid guidance.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('diet')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Diet Routine"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#06d6a0,#3a86ff)">🥗</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Diet & Routine</h3>
+          <p>Personalized diet, hydration, exercise, and sleep tips.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('shop')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=400&q=80" alt="Shop"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#ffbe0b,#fb5607)">🛒</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Shop</h3>
+          <p>Women hygiene, maternity, baby care and nutrition products.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+      <div class="card" onclick="showPage('childcare')">
+        <div class="card-img">
+          <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=400&q=80" alt="Child Care"/>
+          <div class="card-img-overlay">
+            <div class="card-emoji-badge" style="background:linear-gradient(135deg,#06d6a0,#3a86ff)">👶</div>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3>Child Care</h3>
+          <p>Emergency first-aid guidance for children under 8 years.</p>
+          <span class="card-link">Open →</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="quote-card">
+      <p class="quote-text">"A woman's health is her capital."</p>
+      <span class="quote-author">— Harriet Beecher Stowe</span>
+    </div>
+  </section>
+</div>
+
+<!-- ===================== PROFILE PAGE ===================== -->
+<div id="page-profile" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-violet">
+      <div class="banner-tag">STEP 1 · PERSONAL</div>
+      <h2>👤 Your Health Profile</h2>
+      <p>All data stays on your device. Private, secure, and always yours.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🔒 100% Private</span>
+        <span class="banner-chip">💾 Local Storage</span>
+        <span class="banner-chip">✏️ Editable Anytime</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&q=80" alt="Health Profile" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <div class="form-grid">
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" id="p-name" placeholder="Your name"/>
+      </div>
+      <div class="form-group">
+        <label>Age</label>
+        <input type="number" id="p-age" placeholder="Years" min="10" max="100"/>
+      </div>
+      <div class="form-group">
+        <label>Weight (kg)</label>
+        <input type="number" id="p-weight" placeholder="kg" min="20" max="200"/>
+      </div>
+      <div class="form-group">
+        <label>Height (cm)</label>
+        <input type="number" id="p-height" placeholder="cm" min="100" max="220"/>
+      </div>
+      <div class="form-group">
+        <label>Lifestyle</label>
+        <select id="p-lifestyle">
+          <option value="">Select</option>
+          <option value="sedentary">Sedentary (mostly sitting)</option>
+          <option value="light">Lightly Active</option>
+          <option value="moderate">Moderately Active</option>
+          <option value="active">Very Active</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Stress Level (1–10)</label>
+        <input type="range" id="p-stress" min="1" max="10" value="5" oninput="document.getElementById('stressVal').textContent=this.value"/>
+        <span id="stressVal" class="range-val">5</span>
+      </div>
+      <div class="form-group full-width">
+        <label>Existing Health Problems</label>
+        <textarea id="p-health" placeholder="e.g. PCOS, thyroid, diabetes..."></textarea>
+      </div>
+      <div class="form-group full-width">
+        <label>Allergies</label>
+        <textarea id="p-allergies" placeholder="e.g. peanuts, penicillin..."></textarea>
+      </div>
+      <div class="form-group">
+        <label>Pregnancy Status</label>
+        <select id="p-pregnancy">
+          <option value="no">Not Pregnant</option>
+          <option value="yes">Pregnant</option>
+          <option value="planning">Planning Pregnancy</option>
+          <option value="postpartum">Postpartum</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn btn-grad" onclick="saveProfile()">💾 Save Profile</button>
+    <div id="profile-msg" class="success-msg hidden">✅ Profile saved successfully!</div>
+  </div>
+
+  <div id="profile-display" class="profile-display hidden">
+    <h3>Your Profile Summary</h3>
+    <div id="profile-summary" class="profile-summary"></div>
+  </div>
+</div>
+
+<!-- ===================== PERIOD TRACKER ===================== -->
+<div id="page-period" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-rose">
+      <div class="banner-tag">CYCLE HEALTH</div>
+      <h2>📅 Period Cycle Tracker</h2>
+      <p>Know your cycle, predict your next period, and track symptoms with ease.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🔮 Cycle Prediction</span>
+        <span class="banner-chip">🌸 Ovulation Window</span>
+        <span class="banner-chip">📋 History Log</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=600&q=80" alt="Period Tracker" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div class="form-card">
+      <h3>📝 Log Your Cycle</h3>
+      <div class="form-group">
+        <label>Last Period Start Date</label>
+        <input type="date" id="period-date"/>
+      </div>
+      <div class="form-group">
+        <label>Average Cycle Length (days)</label>
+        <input type="number" id="cycle-length" value="28" min="21" max="35"/>
+      </div>
+      <div class="form-group">
+        <label>Symptoms During Period</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" value="cramps"> Cramps</label>
+          <label><input type="checkbox" value="bloating"> Bloating</label>
+          <label><input type="checkbox" value="headache"> Headache</label>
+          <label><input type="checkbox" value="fatigue"> Fatigue</label>
+          <label><input type="checkbox" value="mood_swings"> Mood Swings</label>
+          <label><input type="checkbox" value="heavy_flow"> Heavy Flow</label>
+          <label><input type="checkbox" value="back_pain"> Back Pain</label>
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Notes</label>
+        <textarea id="period-notes" placeholder="Any additional notes..."></textarea>
+      </div>
+      <button class="btn btn-grad" onclick="savePeriod()">📌 Save & Calculate</button>
+    </div>
+    <div class="form-card">
+      <h3>🔮 Cycle Prediction</h3>
+      <div id="period-result" class="period-result">
+        <p class="muted">Enter your last period date to see predictions.</p>
+      </div>
+      <div id="period-reminder" class="reminder-box hidden"></div>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <h3>📋 Cycle History</h3>
+    <div id="cycle-history"></div>
+  </div>
+</div>
+
+<!-- ===================== MOOD TRACKER ===================== -->
+<div id="page-mood" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-sunset">
+      <div class="banner-tag">MENTAL WELLNESS</div>
+      <h2>😊 Mood Tracker</h2>
+      <p>Check in daily. Get personalized food, breathing, and meditation tips for your mood.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🍽️ Mood Foods</span>
+        <span class="banner-chip">🌬️ Breathing</span>
+        <span class="banner-chip">🧘 Meditation</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600&q=80" alt="Mood Wellness" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <h3>💭 How are you feeling today?</h3>
+    <div class="emoji-grid" id="moodGrid">
+      <button class="emoji-btn" data-mood="happy" onclick="selectMood(this)">😄<span>Happy</span></button>
+      <button class="emoji-btn" data-mood="calm" onclick="selectMood(this)">😌<span>Calm</span></button>
+      <button class="emoji-btn" data-mood="anxious" onclick="selectMood(this)">😰<span>Anxious</span></button>
+      <button class="emoji-btn" data-mood="sad" onclick="selectMood(this)">😢<span>Sad</span></button>
+      <button class="emoji-btn" data-mood="angry" onclick="selectMood(this)">😠<span>Angry</span></button>
+      <button class="emoji-btn" data-mood="tired" onclick="selectMood(this)">😴<span>Tired</span></button>
+      <button class="emoji-btn" data-mood="stressed" onclick="selectMood(this)">😤<span>Stressed</span></button>
+      <button class="emoji-btn" data-mood="grateful" onclick="selectMood(this)">🥰<span>Grateful</span></button>
+    </div>
+  </div>
+
+  <div class="form-card" id="stress-quiz">
+    <h3>🧠 Quick Stress Check</h3>
+    <div class="quiz-questions">
+      <div class="quiz-q">
+        <p>1. How well did you sleep last night?</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q1" value="1"> Very poorly</label>
+          <label><input type="radio" name="q1" value="2"> Poorly</label>
+          <label><input type="radio" name="q1" value="3"> Okay</label>
+          <label><input type="radio" name="q1" value="4"> Well</label>
+          <label><input type="radio" name="q1" value="5"> Very well</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <p>2. How overwhelmed do you feel today?</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q2" value="1"> Extremely</label>
+          <label><input type="radio" name="q2" value="2"> Very much</label>
+          <label><input type="radio" name="q2" value="3"> Somewhat</label>
+          <label><input type="radio" name="q2" value="4"> A little</label>
+          <label><input type="radio" name="q2" value="5"> Not at all</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <p>3. Are you able to focus on tasks?</p>
+        <div class="quiz-options">
+          <label><input type="radio" name="q3" value="1"> Not at all</label>
+          <label><input type="radio" name="q3" value="2"> Barely</label>
+          <label><input type="radio" name="q3" value="3"> Somewhat</label>
+          <label><input type="radio" name="q3" value="4"> Mostly</label>
+          <label><input type="radio" name="q3" value="5"> Fully</label>
+        </div>
+      </div>
+    </div>
+    <button class="btn btn-grad" onclick="checkStress()">✨ Check My Wellness</button>
+  </div>
+
+  <div id="mood-suggestions" class="form-card hidden">
+    <h3>💜 Your Wellness Suggestions</h3>
+    <div id="mood-content"></div>
+  </div>
+</div>
+
+<!-- ===================== SYMPTOMS CHECKER ===================== -->
+<div id="page-symptoms" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-fire">
+      <div class="banner-tag">HEALTH GUIDANCE</div>
+      <h2>🩺 Symptoms Checker</h2>
+      <p>Select symptoms for remedies, OTC suggestions, and doctor guidance. Not a diagnosis.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">💊 OTC Suggestions</span>
+        <span class="banner-chip">🌿 Home Remedies</span>
+        <span class="banner-chip">⚕️ Doctor Alerts</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Symptoms Checker" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="form-card">
+    <h3>🔍 Select Your Symptoms</h3>
+    <div class="symptom-grid" id="symptomGrid">
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="heavy_flow">🩸 Heavy Period Flow</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="cramps">😣 Cramps</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="headache">🤕 Headache</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="fatigue">😴 Fatigue</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="stress">😤 Stress</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="pcos">🔴 PCOS Symptoms</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="thyroid">🦋 Thyroid Symptoms</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="bloating">🫃 Bloating</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="nausea">🤢 Nausea</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="back_pain">🔙 Back Pain</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="insomnia">🌙 Insomnia</button>
+      <button class="symptom-btn" onclick="toggleSymptom(this)" data-s="mood_swings">🎭 Mood Swings</button>
+    </div>
+    <div class="form-group" style="margin-top:1rem">
+      <label>Or type additional symptoms:</label>
+      <input type="text" id="custom-symptom" placeholder="e.g. dizziness, chest pain..."/>
+    </div>
+    <button class="btn btn-grad" onclick="checkSymptoms()" style="margin-top:1rem">🔍 Check Symptoms</button>
+  </div>
+
+  <div id="symptom-results" class="form-card hidden">
+    <h3>💊 Guidance & Suggestions</h3>
+    <div id="symptom-content"></div>
+  </div>
+</div>
+
+<!-- ===================== DIET & ROUTINE ===================== -->
+<div id="page-diet" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-ocean">
+      <div class="banner-tag">NUTRITION & WELLNESS</div>
+      <h2>🥗 Diet & Daily Routine</h2>
+      <p>Tell us your goal and food preference — get a fully personalized plan just for you.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🎯 Goal-Based</span>
+        <span class="banner-chip">🌱 Vegan / Veg</span>
+        <span class="banner-chip">💧 Hydration</span>
+        <span class="banner-chip">🏃 Exercise</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Diet Routine" loading="lazy"/>
+    </div>
+  </div>
+
+  <!-- PREFERENCE FORM -->
+  <div class="form-card" id="diet-pref-form">
+    <h3>🎯 Set Your Diet Preferences</h3>
+    <div class="pref-section">
+      <p class="pref-label">What is your goal?</p>
+      <div class="pref-options" id="goalOptions">
+        <button class="pref-btn" data-group="goal" data-val="lose_weight" onclick="selectPref(this)">⚖️ Lose Weight</button>
+        <button class="pref-btn" data-group="goal" data-val="gain_weight" onclick="selectPref(this)">💪 Gain Weight</button>
+        <button class="pref-btn" data-group="goal" data-val="maintain"    onclick="selectPref(this)">🎯 Maintain Weight</button>
+        <button class="pref-btn" data-group="goal" data-val="muscle"      onclick="selectPref(this)">🏋️ Build Muscle</button>
+        <button class="pref-btn" data-group="goal" data-val="energy"      onclick="selectPref(this)">⚡ Boost Energy</button>
+        <button class="pref-btn" data-group="goal" data-val="hormonal"    onclick="selectPref(this)">🌸 Hormonal Balance</button>
+      </div>
+    </div>
+    <div class="pref-section">
+      <p class="pref-label">What is your food preference?</p>
+      <div class="pref-options" id="foodOptions">
+        <button class="pref-btn" data-group="food" data-val="vegan"       onclick="selectPref(this)">🌿 Vegan</button>
+        <button class="pref-btn" data-group="food" data-val="vegetarian"  onclick="selectPref(this)">🥦 Vegetarian</button>
+        <button class="pref-btn" data-group="food" data-val="eggetarian"  onclick="selectPref(this)">🥚 Eggetarian</button>
+        <button class="pref-btn" data-group="food" data-val="non_veg"     onclick="selectPref(this)">🍗 Non-Vegetarian</button>
+        <button class="pref-btn" data-group="food" data-val="keto"        onclick="selectPref(this)">🥑 Keto</button>
+        <button class="pref-btn" data-group="food" data-val="gluten_free" onclick="selectPref(this)">🌾 Gluten-Free</button>
+      </div>
+    </div>
+    <div class="pref-section">
+      <p class="pref-label">How many meals per day?</p>
+      <div class="pref-options" id="mealsOptions">
+        <button class="pref-btn" data-group="meals" data-val="2" onclick="selectPref(this)">2 Meals</button>
+        <button class="pref-btn" data-group="meals" data-val="3" onclick="selectPref(this)">3 Meals</button>
+        <button class="pref-btn" data-group="meals" data-val="5" onclick="selectPref(this)">5 Small Meals</button>
+        <button class="pref-btn" data-group="meals" data-val="if" onclick="selectPref(this)">⏱️ Intermittent Fasting</button>
+      </div>
+    </div>
+    <button class="btn btn-grad" onclick="generateDietPlan()" style="margin-top:0.5rem">🥗 Generate My Plan</button>
+    <div id="diet-no-profile" class="info-box hidden" style="margin-top:1rem">
+      ℹ️ Please <a href="#" onclick="showPage('profile')">complete your health profile</a> for fully personalized suggestions.
+    </div>
+  </div>
+
+  <div id="diet-content" class="hidden">
+    <div id="diet-pref-summary" class="diet-pref-summary"></div>
+    <div class="cards-grid" id="diet-cards"></div>
+    <button class="btn btn-grad" onclick="resetDietPref()" style="margin-bottom:1rem">🔄 Change Preferences</button>
+  </div>
+</div>
+
+<!-- ===================== SHOP ===================== -->
+<div id="page-shop" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-gold">
+      <div class="banner-tag">WELLNESS STORE</div>
+      <h2>🛒 Women & Child Care Shop</h2>
+      <p>Quality products for hygiene, maternity, nutrition, baby care, and child essentials.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🌸 Hygiene</span>
+        <span class="banner-chip">🤰 Maternity</span>
+        <span class="banner-chip">💊 Nutrition</span>
+        <span class="banner-chip">👶 Baby Care</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80" alt="Shop" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="shop-tabs">
+    <button class="tab-btn active" onclick="filterProducts('all', this)">All</button>
+    <button class="tab-btn" onclick="filterProducts('hygiene', this)">Women Hygiene</button>
+    <button class="tab-btn" onclick="filterProducts('maternity', this)">Maternity</button>
+    <button class="tab-btn" onclick="filterProducts('nutrition', this)">Nutrition</button>
+    <button class="tab-btn" onclick="filterProducts('baby', this)">Baby Care</button>
+    <button class="tab-btn" onclick="filterProducts('child', this)">Child Care</button>
+  </div>
+
+  <div class="products-grid" id="productsGrid"></div>
+
+  <div class="cart-section">
+    <h3>🛒 Cart <span id="cart-count" class="badge">0</span></h3>
+    <div id="cart-items"></div>
+    <div id="cart-total" class="cart-total hidden">
+      <strong>Total: ₹<span id="total-amount">0</span></strong>
+      <button class="btn btn-grad" onclick="checkout()">Checkout →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== CHILD CARE ===================== -->
+<div id="page-childcare" class="page">
+  <div class="module-banner">
+    <div class="banner-left bg-forest">
+      <div class="banner-tag">CHILD SAFETY · UNDER 8 YRS</div>
+      <h2>👶 Child Care Emergency Guide</h2>
+      <p>First-aid steps, safety precautions, and OTC guidance for common child emergencies.</p>
+      <div class="banner-chips">
+        <span class="banner-chip">🌡️ Fever</span>
+        <span class="banner-chip">🤧 Cold & Cough</span>
+        <span class="banner-chip">🩹 Injury</span>
+        <span class="banner-chip">💧 Dehydration</span>
+      </div>
+    </div>
+    <div class="banner-right">
+      <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=600&q=80" alt="Child Care" loading="lazy"/>
+    </div>
+  </div>
+
+  <div class="symptom-grid">
+    <button class="symptom-btn" onclick="showChildCare('fever')">🌡️ Fever</button>
+    <button class="symptom-btn" onclick="showChildCare('cough')">😮‍💨 Cough</button>
+    <button class="symptom-btn" onclick="showChildCare('cold')">🤧 Cold</button>
+    <button class="symptom-btn" onclick="showChildCare('injury')">🩹 Injury</button>
+    <button class="symptom-btn" onclick="showChildCare('vomiting')">🤮 Vomiting</button>
+    <button class="symptom-btn" onclick="showChildCare('dehydration')">💧 Dehydration</button>
+  </div>
+
+  <div id="childcare-result" class="form-card hidden" style="margin-top:1.5rem">
+    <div id="childcare-content"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
